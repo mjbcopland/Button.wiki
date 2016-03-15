@@ -8,11 +8,11 @@ To start, here is a list of the functions available in the library:
 - [`isReleased()`](#isReleased)
 - [`wasPressed()`](#wasPressed)
 - [`wasReleased()`](#wasReleased)
-- [`pressedFor()`](#pressedFor)
-- [`releasedFor()`](#releasedFor)
+- [`pressedFor(ms)`](#pressedFor)
+- [`releasedFor(ms)`](#releasedFor)
 - [`lastChange()`](#lastChange)
 
-#### Constructor
+#### Button(pin, puEnable, invert, dbTime)
 
 #### `read()`
 
@@ -24,9 +24,9 @@ To start, here is a list of the functions available in the library:
 
 #### `wasReleased()`
 
-#### `pressedFor()`
+#### `pressedFor(ms)`
 
-#### `releasedFor()`
+#### `releasedFor(ms)`
 
 #### `lastChange()`
 
