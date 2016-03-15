@@ -12,7 +12,7 @@ To start, here is a list of the functions available in the library:
 - [`releasedFor(ms)`](#releasedFor)
 - [`lastChange()`](#lastChange)
 
-#### Button(pin, puEnable, invert, dbTime)
+#### `Button(pin, puEnable, invert, dbTime)`
 
 #### `read()`
 
